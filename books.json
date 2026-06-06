@@ -1,0 +1,17 @@
+[
+  {
+    "title": "The Pragmatic Programmer",
+    "author": "David Thomas",
+    "year": "1999"
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert Martin",
+    "year": "2008"
+  },
+  {
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "year": "2019"
+  }
+]
